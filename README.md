@@ -4,9 +4,9 @@ A customizable **Year in Code** card generator for developers, students, and ope
 
 ## Preview
 
-![Dev Wrapped 2026 Story Export](./public/TIRTH-25-wrapped-2026-story.png)
-
-> *Tip: Make sure your preview image is saved at `public/TIRTH-25-wrapped-2026-story_2.jpg`, or update the path above to match your filename.*
+<p align="center">
+  <img src="./public/TIRTH-25-wrapped-2026-story.png" alt="Dev Wrapped 2026 Story Export" width="300" />
+</p>
 
 ## Features
 
