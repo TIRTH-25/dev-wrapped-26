@@ -15,7 +15,7 @@ export default function WrapPage() {
   const accentHex = THEMES[data.theme].swatch[1];
 
   return (
-    <main className="min-h-screen overflow-x-hidden bg-[#07080D] px-4 pb-20 pt-5 text-white sm:px-6 sm:py-8 lg:px-10 lg:pb-8">
+    <main className="min-h-screen overflow-x-clip bg-[#07080D] px-4 pb-20 pt-5 text-white sm:px-6 sm:py-8 lg:px-10 lg:pb-8">
       <div className="mx-auto max-w-6xl">
         {/* Top Nav */}
         <div className="mb-6 flex items-center justify-between gap-2 sm:mb-8">
