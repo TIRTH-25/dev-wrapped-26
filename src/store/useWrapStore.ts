@@ -167,6 +167,7 @@ export const useWrapStore = create<WrapStore>((set) => ({
         name: payload.name,
         handle: payload.handle,
         avatarUrl: payload.avatarUrl,
+        customBgUrl: "",
         companyOrCollege: payload.company || state.data.companyOrCollege,
         languages: payload.topLanguages.length
           ? payload.topLanguages
