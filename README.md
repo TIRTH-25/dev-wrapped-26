@@ -1,11 +1,28 @@
-# Dev Wrapped 2026
+<p align="center">
+  <img src="./public/og-image.png" alt="DevWrapped.26 — Your 2026 Year in Code" width="100%" />
+</p>
+
+<h1 align="center">DevWrapped.26</h1>
+
+<p align="center">
+  <strong>Your 2026 Year in Code, wrapped in seconds.</strong><br />
+  Auto-sync your 2026 stats from GitHub or customize manually—no login, zero watermarks.
+</p>
+
+<p align="center">
+  <a href="https://dev-wrapped-26.vercel.app/"><strong>Live Demo</strong></a> •
+  <a href="https://dev-wrapped-26.vercel.app/wrap"><strong>Create Your Wrap</strong></a> •
+  <a href="https://github.com/TIRTH-25/dev-wrapped-26"><strong>GitHub</strong></a>
+</p>
+
+---
 
 A customizable **Year in Code** card generator for developers, students, and open-source contributors. Auto-fill your 2026 stats from GitHub or enter them manually, customize your theme and tech stack, and export crisp, ready-to-share PNGs for Stories, Instagram, X, or LinkedIn.
 
-## Preview
+## Story Preview
 
 <p align="center">
-  <img src="./public/TIRTH-25-wrapped-2026-story.png" alt="Dev Wrapped 2026 Story Export" width="300" />
+  <img src="./public/TIRTH-25-wrapped-2026-story.png" alt="DevWrapped.26 Story Export" width="300" />
 </p>
 
 ## Features
@@ -21,6 +38,7 @@ A customizable **Year in Code** card generator for developers, students, and ope
   - **Square (1:1)** — `1080×1080` (Instagram & X feeds)
   - **Wide (4:3)** — `1440×1080` (LinkedIn, slides & desktop)
 - **One-Click Share & Copy** — Uses the native Web Share API on supported devices with automatic clipboard image copy and download fallbacks.
+- **Zero Friction** — No login required, no OAuth permissions, and zero watermarks on exports.
 
 ## Themes
 
@@ -43,15 +61,20 @@ A customizable **Year in Code** card generator for developers, students, and ope
 ## Project Structure
 
 ```text
-dev-wrapped-2026/
+dev-wrapped-26/
 ├── public/
-│   └── TIRTH-25-wrapped-2026-story_2.jpg
+│   ├── og-image.png
+│   └── TIRTH-25-wrapped-2026-story.png
 ├── src/
 │   ├── app/
 │   │   ├── api/github/route.ts    # GitHub stats fetcher API route
 │   │   ├── wrap/page.tsx          # Main card builder & live preview page
 │   │   ├── globals.css
-│   │   └── page.tsx               # Landing page
+│   │   ├── icon.svg               # App favicon
+│   │   ├── layout.tsx             # Root layout & SEO metadata
+│   │   ├── page.tsx               # Landing page
+│   │   ├── robots.ts              # Search engine crawl rules
+│   │   └── sitemap.ts             # Dynamic XML sitemap
 │   ├── components/
 │   │   ├── AvatarCropModal.tsx    # Drag & zoom avatar cropper
 │   │   ├── EditorPanel.tsx        # Stats, profile, stack & theme controls
@@ -75,8 +98,8 @@ dev-wrapped-2026/
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/TIRTH-25/dev-wrapped-2026.git](https://github.com/TIRTH-25/dev-wrapped-2026.git)
-   cd dev-wrapped-2026
+   git clone [https://github.com/TIRTH-25/dev-wrapped-26.git](https://github.com/TIRTH-25/dev-wrapped-26.git)
+   cd dev-wrapped-26
    ```
 
 2. **Install dependencies**
@@ -84,7 +107,7 @@ dev-wrapped-2026/
    npm install
    ```
 
-3. **(Optional) Configure a GitHub token**
+3. **(Optional) Configure a GitHub token**  
    Create a `.env.local` file in the root directory to avoid GitHub API rate limits:
    ```env
    GITHUB_TOKEN=your_github_personal_access_token
@@ -100,7 +123,7 @@ dev-wrapped-2026/
 
 Deploy directly on **[Vercel](https://vercel.com/new)**:
 
-1. Sign in with GitHub and import **`dev-wrapped-2026`**.
+1. Sign in with GitHub and import **`dev-wrapped-26`**.
 2. If you use a GitHub token locally, expand **Environment Variables** and add `GITHUB_TOKEN`.
 3. Click **Deploy**.
 
