@@ -8,6 +8,8 @@ import {
   SiGithub,
   SiGitlab,
   SiGo,
+  SiHtml5,
+  SiCss,
   SiJavascript,
   SiMongodb,
   SiNextdotjs,
@@ -49,6 +51,8 @@ export const TOOL_OPTIONS: StackOption[] = [
 ];
 
 export const LANGUAGE_OPTIONS: StackOption[] = [
+  { name: 'HTML', category: 'Lang', icon: SiHtml5, color: '#E34F26' },
+  { name: 'CSS', category: 'Lang', icon: SiCss, color: '#1572B6' },
   { name: 'TypeScript', category: 'Lang', icon: SiTypescript, color: '#3178C6' },
   { name: 'JavaScript', category: 'Lang', icon: SiJavascript, color: '#F7DF1E' },
   { name: 'Python', category: 'Lang', icon: SiPython, color: '#3776AB' },

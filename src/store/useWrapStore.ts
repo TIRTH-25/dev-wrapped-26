@@ -28,6 +28,12 @@ const DEFAULT_ROLES: Record<WrapPersona, string> = {
   "open-source": "Open Source Contributor",
 };
 
+const DEFAULT_TAGLINES: Record<WrapPersona, string> = {
+  developer: "Code, Coffee, and Deploys",
+  student: "DSA, Late Nights, and Tutorials",
+  "open-source": "Commits, PRs, and Releases",
+};
+
 const DEFAULT_STATS: Record<WrapPersona, StatItem[]> = {
   developer: [
     { id: "loc", label: "Lines of Code", value: "30k+" },
@@ -72,6 +78,7 @@ const INITIAL_DATA: WrapData = {
   stats: DEFAULT_STATS.developer,
   languages: ["TypeScript", "Python", "JavaScript"],
   tools: ["VS Code", "Git", "Postman"],
+  tagline: DEFAULT_TAGLINES.developer,
 };
 
 export const useWrapStore = create<WrapStore>((set) => ({
@@ -92,6 +99,10 @@ export const useWrapStore = create<WrapStore>((set) => ({
             : stat.value,
       }));
 
+      const isDefaultTagline =
+        !state.data.tagline ||
+        Object.values(DEFAULT_TAGLINES).includes(state.data.tagline);
+
       return {
         data: {
           ...state.data,
@@ -102,6 +113,9 @@ export const useWrapStore = create<WrapStore>((set) => ({
             state.data.dataSource === "github"
               ? state.data.role
               : DEFAULT_ROLES[personaType],
+          tagline: isDefaultTagline
+            ? DEFAULT_TAGLINES[personaType]
+            : state.data.tagline,
         },
       };
     }),
@@ -132,7 +146,7 @@ export const useWrapStore = create<WrapStore>((set) => ({
       const exists = state.data.languages.includes(lang);
       const next = exists
         ? state.data.languages.filter((l) => l !== lang)
-        : [...state.data.languages, lang].slice(0, 6);
+        : [...state.data.languages, lang].slice(0, 4);
       return { data: { ...state.data, languages: next } };
     }),
 
@@ -141,7 +155,7 @@ export const useWrapStore = create<WrapStore>((set) => ({
       const exists = state.data.tools.includes(tool);
       const next = exists
         ? state.data.tools.filter((t) => t !== tool)
-        : [...state.data.tools, tool].slice(0, 6);
+        : [...state.data.tools, tool].slice(0, 4);
       return { data: { ...state.data, tools: next } };
     }),
 

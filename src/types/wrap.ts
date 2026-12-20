@@ -2,8 +2,14 @@ export type WrapPersona = 'developer' | 'student' | 'open-source';
 
 export type DataSource = 'manual' | 'github';
 
-export type ThemeId = 'obsidian' | 'midnight' | 'emerald' | 'sunset';
-
+export type ThemeId =
+  | "default"
+  | "obsidian"
+  | "midnight"
+  | "crimson"
+  | "sunset"
+  | "bloodred"
+  | "violet";
 export interface StatItem {
   id: string;
   label: string;
@@ -27,4 +33,5 @@ export interface WrapData {
   stats: StatItem[];
   languages: string[];
   tools: string[];
+  tagline: string;
 }

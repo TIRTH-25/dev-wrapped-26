@@ -24,66 +24,68 @@ const BRAND_ACCENT = "#A3E635"; // Consistent page accent (Acid Lime)
 
 const COMMIT_LOGS = [
   "feat: shipped portfolio v2.0",
-  "fix: resolved hydration mismatch",
-  "perf: reduced bundle size by 38%",
+  "chore: chai break #7 before fixing 1 bug",
+  "fix: client said 'make the logo little bigger'",
   "chore: hit 100-day coding streak",
-  "feat: integrated GitHub GraphQL API",
-  "refactor: clean Zustand state store",
-  "feat: added 3x retina PNG export",
+  "fix: it worked on my machine",
+  "chore: promised manager 'bas 5 minute mein ho jayega'",
+  "feat: deployed on a Friday (and survived)",
 ];
 
 const HERO_CARDS: WrapData[] = [
   {
     personaType: "developer",
     dataSource: "github",
-    name: "Tirth Patel",
-    handle: "Dev.TIRTH",
+    name: "Anurag Hazra",
+    handle: "anuraghazra",
     role: "Full-Stack Developer",
-    companyOrCollege: "MSU Baroda",
-    persona: "Sharma Ji Ka Dev",
+    companyOrCollege: "@razorpay",
+    persona: "OSS Legend",
     theme: "obsidian",
-    avatarUrl: "",
+    avatarUrl: "https://avatars.githubusercontent.com/u/35374649?v=4",
     polaroidUrl: "",
     customBgUrl: "",
     bgOpacity: 0.25,
     polaroidCaption:
-      "2026 plot twist: it worked on my machine. Nobody asked why.",
+      "40 commits, 83k stars. Sometimes one legendary repo is all you need.",
     stats: [
-      { id: "loc", label: "Lines of Code", value: "30k+" },
-      { id: "commits", label: "Commits", value: "480+" },
-      { id: "bugs", label: "Bugs Fixed", value: "143" },
-      { id: "projects", label: "Projects Shipped", value: "12+" },
-      { id: "hours", label: "Hours Coded", value: "1,200+" },
-      { id: "coffee", label: "Coffees Consumed", value: "500+" },
+      { id: "contributions", label: "Contributions", value: "892" },
+      { id: "commits", label: "Commits", value: "40" },
+      { id: "prs", label: "Pull Requests", value: "45" },
+      { id: "streak", label: "Longest Streak", value: "26d" },
+      { id: "stars", label: "Total Stars", value: "83,851" },
+      { id: "repos", label: "Repos Created", value: "0" },
     ],
-    tools: ["vscode", "git", "postman"],
-    languages: ["typescript", "python", "javascript"],
+    tools: ["VS Code", "Git", "Postman", "Teams"],
+    languages: ["JavaScript", "TypeScript", "HTML", "CSS"],
+    tagline: "Code, Coffee, and Deploys",
   },
   {
-    personaType: "student",
+    personaType: "developer",
     dataSource: "manual",
-    name: "Aarav Mehta",
-    handle: "aarav.dev",
-    role: "CS Undergrad",
-    companyOrCollege: "IIT Bombay",
-    persona: "DSA Grinder",
-    theme: "midnight",
-    avatarUrl: "",
+    name: "Tirth Patel",
+    handle: "TIRTH-25",
+    role: "Full Stack Developer",
+    companyOrCollege: "Home",
+    persona: "3AM Debugger",
+    theme: "bloodred",
+    avatarUrl: "/avatar.jpeg",
     polaroidUrl: "",
-    customBgUrl: "",
-    bgOpacity: 0.25,
+    customBgUrl: "/bg.jpg",
+    bgOpacity: 0.65,
     polaroidCaption:
-      "Started 2026 in tutorial hell. Ended it still Googling how to center a div.",
+      "Pushed to prod on a Friday, prayed once, and somehow survived 2026.",
     stats: [
-      { id: "dsa", label: "DSA Solved", value: "340+" },
-      { id: "hackathons", label: "Hackathons", value: "6" },
-      { id: "courses", label: "Courses Done", value: "9" },
-      { id: "streak", label: "Longest Streak", value: "64d" },
-      { id: "projects", label: "Projects Built", value: "8" },
-      { id: "nights", label: "Late Nights", value: "120+" },
+      { id: "loc", label: "Lines of Code", value: "42k+" },
+      { id: "commits", label: "Commits", value: "610+" },
+      { id: "bugs", label: "Bugs Fixed", value: "198" },
+      { id: "projects", label: "Projects Shipped", value: "16+" },
+      { id: "hours", label: "Hours Coded", value: "1,450+" },
+      { id: "coffee", label: "Coffees Consumed", value: "620+" },
     ],
-    tools: ["vscode", "git", "notion"],
-    languages: ["cpp", "python", "javascript"],
+    tools: ["VS Code", "Docker", "Postman", "Git"],
+    languages: ["TypeScript", "JavaScript", "Python", "SQL"],
+    tagline: "Localhost. Prod. Peace.",
   },
   {
     personaType: "open-source",
@@ -93,8 +95,8 @@ const HERO_CARDS: WrapData[] = [
     role: "OSS Maintainer",
     companyOrCollege: "GitHub",
     persona: "Bug Hunter",
-    theme: "emerald",
-    avatarUrl: "",
+    theme: "crimson",
+    avatarUrl: "https://avatars.githubusercontent.com/u/8105936?v=4",
     polaroidUrl: "",
     customBgUrl: "",
     bgOpacity: 0.25,
@@ -108,34 +110,36 @@ const HERO_CARDS: WrapData[] = [
       { id: "streak", label: "Streak", value: "112d" },
       { id: "hours", label: "Hours Coded", value: "950+" },
     ],
-    tools: ["vscode", "git", "docker"],
-    languages: ["typescript", "rust", "go"],
+    tools: ["VS Code", "Git", "Docker", "Postman"],
+    languages: ["TypeScript", "Rust", "Go", "Python"],
+    tagline: "Commits, PRs, and Releases",
   },
   {
-    personaType: "developer",
+    personaType: "student",
     dataSource: "manual",
-    name: "Rhea Kapoor",
-    handle: "dev.rhea",
-    role: "Frontend Engineer",
-    companyOrCollege: "Indie",
-    persona: "3AM Debugger",
-    theme: "sunset",
-    avatarUrl: "",
+    name: "Aarav Mehta",
+    handle: "aarav.dev",
+    role: "CS Undergrad",
+    companyOrCollege: "IIT Bombay",
+    persona: "DSA Grinder",
+    theme: "midnight",
+    avatarUrl: "https://avatars.githubusercontent.com/u/180008305?v=4",
     polaroidUrl: "",
     customBgUrl: "",
     bgOpacity: 0.25,
     polaroidCaption:
-      "Pushed to prod on a Friday, prayed once, and somehow survived 2026.",
+      "Started 2026 in tutorial hell. Ended it still Googling how to center a div.",
     stats: [
-      { id: "loc", label: "Lines of Code", value: "42k+" },
-      { id: "commits", label: "Commits", value: "610+" },
-      { id: "bugs", label: "Bugs Fixed", value: "198" },
-      { id: "projects", label: "Projects Shipped", value: "16+" },
-      { id: "hours", label: "Hours Coded", value: "1,450+" },
-      { id: "coffee", label: "Coffees Consumed", value: "620+" },
+      { id: "dsa", label: "DSA Solved", value: "340+" },
+      { id: "hackathons", label: "Hackathons", value: "6" },
+      { id: "courses", label: "Courses Done", value: "9" },
+      { id: "streak", label: "Longest Streak", value: "64d" },
+      { id: "projects", label: "Projects Built", value: "8" },
+      { id: "nights", label: "Late Nights", value: "120+" },
     ],
-    tools: ["vscode", "figma", "git"],
-    languages: ["typescript", "javascript", "css"],
+    tools: ["VS Code", "Git", "Notion", "Postman"],
+    languages: ["C++", "Python", "JavaScript", "SQL"],
+    tagline: "DSA, Late Nights, and Tutorials",
   },
 ];
 
@@ -191,18 +195,18 @@ const PERSONA_CARDS: {
 const FEATURES = [
   {
     icon: Zap,
-    title: "Hybrid Input",
-    text: "Auto-fill straight from GitHub GraphQL or type every stat manually—and edit anything anytime.",
+    title: "GitHub Sync or Manual",
+    text: "Pull real 2026 commits, PRs, and streaks in one click or type your own stats. Edit anything anytime.",
   },
   {
     icon: Palette,
-    title: "Curated Dark Themes",
-    text: "Switch instantly between Obsidian, Midnight, Emerald, and Sunset or upload a custom background.",
+    title: "6 Themes + Custom BG",
+    text: "Switch between Obsidian, Midnight, Crimson, Sunset, Blood Red, and Violet or use the Default glass theme with your own backdrop.",
   },
   {
     icon: Download,
-    title: "3× Retina PNG Export",
-    text: "Download razor-sharp cards built with html-to-image, ready for LinkedIn, X, or Instagram Stories.",
+    title: "Export for Any App",
+    text: "Download crisp PNGs sized for 9:16 Stories/TikTok, 1:1 Square, and 4:3 Posts—zero cropping.",
   },
 ];
 
@@ -233,52 +237,36 @@ export default function HomePage() {
 
       {/* Navbar */}
       <header className="sticky top-0 z-30 border-b border-white/[0.08] bg-[#06070B]/75 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 sm:py-4">
           <Link
             href="/"
-            className="group flex select-none items-center gap-3"
+            className="group flex select-none items-center gap-2 sm:gap-2.5"
             aria-label="Dev Wrapped 2026 Home"
           >
             <div
-              className="relative flex h-9 w-9 items-center justify-center rounded-xl border transition-all duration-300 group-hover:-rotate-6 group-hover:scale-105"
+              className="flex h-8 w-8 items-center justify-center rounded-lg border transition-transform duration-300 group-hover:scale-105"
               style={{
-                borderColor: `${BRAND_ACCENT}55`,
-                backgroundColor: `${BRAND_ACCENT}14`,
-                boxShadow: `0 0 20px -6px ${BRAND_ACCENT}55`,
+                borderColor: `${BRAND_ACCENT}40`,
+                backgroundColor: `${BRAND_ACCENT}12`,
               }}
             >
-              <span
-                className="pointer-events-none absolute inset-0 rounded-xl opacity-0 blur-md transition-opacity duration-300 group-hover:opacity-50"
-                style={{ backgroundColor: BRAND_ACCENT }}
-              />
-              <Terminal
-                className="relative h-4 w-4 transition-transform duration-300 group-hover:scale-110"
-                style={{ color: BRAND_ACCENT }}
-              />
+              <Terminal className="h-4 w-4" style={{ color: BRAND_ACCENT }} />
             </div>
 
-            <div className="flex flex-col leading-none">
-              <div className="flex items-center gap-1.5">
-                <span className="text-sm font-extrabold tracking-tight text-white sm:text-base">
-                  Dev
-                  <span className="font-semibold text-white/70">Wrapped</span>
-                </span>
-                <span
-                  className="rounded-md px-1.5 py-0.5 font-mono text-[9px] font-black tracking-wider text-black transition-transform duration-300 group-hover:translate-x-0.5 group-hover:scale-105"
-                  style={{ backgroundColor: BRAND_ACCENT }}
-                >
-                  26
-                </span>
-              </div>
-            </div>
+            <span className="text-base font-extrabold tracking-[-0.04em] text-white sm:text-lg">
+              Dev<span style={{ color: BRAND_ACCENT }}>Wrapped</span>
+              <span className="font-mono text-sm font-semibold text-white/50 transition-colors group-hover:text-white/80 sm:text-base">
+                .26
+              </span>
+            </span>
           </Link>
 
-          <div className="flex items-center gap-5">
+          <div className="flex items-center gap-3 sm:gap-5">
             <a
               href="https://github.com/TIRTH-25/dev-wrapped-26"
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-2 text-xs font-semibold text-white/85 transition-all duration-200 hover:-translate-y-0.5 hover:border-white/25 hover:bg-white/[0.08] hover:text-white"
+              className="group inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-3 py-2 text-xs font-semibold text-white/85 transition-all duration-200 hover:-translate-y-0.5 hover:border-white/25 hover:bg-white/[0.08] hover:text-white sm:px-3.5"
             >
               {/* GitHub Mark */}
               <svg
@@ -288,7 +276,7 @@ export default function HomePage() {
                 <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
               </svg>
 
-              <span>Star on GitHub</span>
+              <span className="hidden sm:inline">Star on GitHub</span>
 
               {/* Only the Star is Gold */}
               <svg
@@ -308,9 +296,9 @@ export default function HomePage() {
       </header>
 
       {/* Split Hero Section */}
-      <section className="relative z-10 mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-6 pb-10 pt-10 lg:grid-cols-12 lg:pb-12 lg:pt-12">
+      <section className="relative z-10 mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 px-4 pb-10 pt-8 sm:gap-10 sm:px-6 sm:pt-10 lg:grid-cols-12 lg:pb-12 lg:pt-12">
         {/* Left: Copy + CTA */}
-        <div className="lg:col-span-6">
+        <div className="text-center lg:col-span-6 lg:text-left">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-3 py-1 font-mono text-[11px] font-medium text-white/80">
             <span
               className="h-1.5 w-1.5 animate-pulse rounded-full"
@@ -327,13 +315,13 @@ export default function HomePage() {
             </span>
           </h1>
 
-          <p className="mt-5 max-w-lg text-sm leading-relaxed text-white/60 sm:text-base">
+          <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-white/60 sm:mt-5 sm:text-base lg:mx-0">
             Turn your 2026 commits, streaks, projects, and top languages into a
             shareable developer card. Pull real stats from GitHub or customize
             every metric manually.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3 sm:mt-8 lg:justify-start">
             <Link
               href="/wrap"
               style={{
@@ -353,30 +341,29 @@ export default function HomePage() {
             </a>
           </div>
 
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-white/60">
-            {[
-              "No login required",
-              "Free & open source",
-              "Instant PNG export",
-            ].map((item) => (
-              <span key={item} className="inline-flex items-center gap-1.5">
-                <span className="h-1.5 w-1.5 rounded-full bg-lime-400/80" />
-                {item}
-              </span>
-            ))}
+          <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-white/60 lg:justify-start">
+            {["No login required", "Zero watermarks", "Instant PNG export"].map(
+              (item) => (
+                <span key={item} className="inline-flex items-center gap-1.5">
+                  <span className="h-1.5 w-1.5 rounded-full bg-lime-400/80" />
+                  {item}
+                </span>
+              ),
+            )}
           </div>
         </div>
 
         {/* Right: Animated 4-Card Real WrapCard Stack */}
         <div
-          className="flex flex-col items-center lg:col-span-6"
+          className="mt-2 flex flex-col items-center lg:col-span-6 lg:mt-0"
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
         >
-          <div className="relative flex h-[540px] w-full max-w-[390px] items-center justify-center">
+          {/* Give mobile enough height so the card never covers the dots below */}
+          <div className="relative flex h-[540px] w-full max-w-[390px] items-center justify-center sm:h-[540px]">
             {/* Soft Ambient Glow Behind Active Card */}
             <div
-              className="pointer-events-none absolute h-72 w-72 rounded-full opacity-25 blur-[90px] transition-colors duration-700"
+              className="pointer-events-none absolute h-60 w-60 rounded-full opacity-25 blur-[80px] transition-colors duration-700 sm:h-72 sm:w-72 sm:blur-[90px]"
               style={{ backgroundColor: activeCardGlow }}
             />
 
@@ -386,13 +373,12 @@ export default function HomePage() {
 
               const stackClass =
                 offset === 0
-                  ? "z-40 translate-x-0 translate-y-0 rotate-0 scale-100 opacity-100 drop-shadow-[0_25px_50px_rgba(0,0,0,0.65)]"
+                  ? "z-40 translate-x-0 translate-y-0 rotate-0 scale-100 opacity-100 drop-shadow-[0_25px_50px_rgba(0,0,0,0.85)]"
                   : offset === 1
-                    ? "z-30 translate-x-12 translate-y-3 rotate-[7deg] scale-[0.88] opacity-60 hover:opacity-85 hover:translate-x-14 cursor-pointer"
+                    ? "z-30 translate-x-10 sm:translate-x-14 translate-y-3 rotate-[6deg] sm:rotate-[7deg] scale-[0.82] sm:scale-[0.88] opacity-75 sm:opacity-65 hover:opacity-90 cursor-pointer"
                     : offset === 2
-                      ? "z-20 -translate-x-12 translate-y-3 -rotate-[7deg] scale-[0.88] opacity-50 hover:opacity-75 hover:-translate-x-14 cursor-pointer"
-                      : "z-10 translate-x-0 translate-y-6 rotate-0 scale-[0.78] opacity-20 hover:opacity-45 cursor-pointer";
-
+                      ? "z-20 -translate-x-10 sm:-translate-x-14 translate-y-3 -rotate-[6deg] sm:-rotate-[7deg] scale-[0.82] sm:scale-[0.88] opacity-65 sm:opacity-55 hover:opacity-80 cursor-pointer"
+                      : "z-10 translate-x-0 translate-y-6 rotate-0 scale-[0.72] sm:scale-[0.78] opacity-0 sm:opacity-20 pointer-events-none";
               return (
                 <div
                   key={card.handle}
@@ -400,7 +386,7 @@ export default function HomePage() {
                   className={`absolute transition-all duration-700 [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] ${stackClass}`}
                 >
                   <div
-                    className={`pointer-events-none origin-center scale-[0.9] sm:scale-95 ${
+                    className={`pointer-events-none origin-center scale-[0.82] sm:scale-95 ${
                       offset === 0
                         ? "animate-[float_4s_ease-in-out_infinite]"
                         : ""
@@ -413,8 +399,8 @@ export default function HomePage() {
             })}
           </div>
 
-          {/* Clean Theme Switcher Dots (Card Stack Only) */}
-          <div className="mt-2 flex items-center gap-2.5 rounded-full border border-white/10 bg-[#0C0E16]/90 px-3.5 py-1.5 backdrop-blur-md">
+          {/* Clean Theme Switcher Dots — Always visible & separated */}
+          <div className="relative z-50 mt-5 flex items-center gap-2.5 rounded-full border border-white/10 bg-[#0C0E16]/90 px-4 py-2 backdrop-blur-md sm:mt-2 sm:px-3.5 sm:py-1.5">
             {HERO_CARDS.map((card, i) => (
               <button
                 key={card.handle}
@@ -457,7 +443,7 @@ export default function HomePage() {
       {/* Persona Mode Selector */}
       <section
         id="modes"
-        className="relative z-10 mx-auto max-w-6xl px-6 py-14"
+        className="relative z-10 mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14"
       >
         <div className="mb-8 text-center">
           <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
@@ -468,7 +454,7 @@ export default function HomePage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
           {PERSONA_CARDS.map((card) => {
             const Icon = card.icon;
             return (
@@ -476,7 +462,7 @@ export default function HomePage() {
                 key={card.id}
                 type="button"
                 onClick={() => handleSelectPersona(card.id)}
-                className={`group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0C0E16]/90 p-6 text-left transition duration-200 hover:-translate-y-1 ${card.border}`}
+                className={`group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0C0E16]/90 p-5 text-left transition duration-200 hover:-translate-y-1 sm:p-6 ${card.border}`}
               >
                 <div
                   className={`pointer-events-none absolute inset-0 bg-gradient-to-b ${card.glow} opacity-0 transition group-hover:opacity-100`}
@@ -510,8 +496,8 @@ export default function HomePage() {
       </section>
 
       {/* Feature Highlights */}
-      <section className="relative z-10 mx-auto max-w-6xl px-6 pb-14">
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+      <section className="relative z-10 mx-auto max-w-6xl px-4 pb-12 sm:px-6 sm:pb-14">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {FEATURES.map((feat) => {
             const Icon = feat.icon;
             return (
@@ -534,7 +520,7 @@ export default function HomePage() {
       </section>
 
       <footer className="relative z-10 border-t border-white/[0.07] py-8">
-        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-6 text-center text-xs text-white/40">
+        <div className="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 text-center text-xs text-white/40 sm:px-6">
           <div className="flex items-center gap-4">
             <a
               href="https://github.com/TIRTH-25"

@@ -89,10 +89,13 @@ const WrapCard = forwardRef<HTMLDivElement, WrapCardProps>(({ data }, ref) => {
         : Briefcase;
 
   const bgColorMap: Record<WrapData["theme"], string> = {
+    default: "#09090B",
     obsidian: "#050507",
     midnight: "#070B19",
-    emerald: "#05110E",
+    crimson: "#16070B",
     sunset: "#160A14",
+    bloodred: "#0A0000",
+    violet: "#120724",
   };
 
   return (
@@ -208,8 +211,8 @@ const WrapCard = forwardRef<HTMLDivElement, WrapCardProps>(({ data }, ref) => {
         {/* Centered Tagline Separator */}
         <div className="flex items-center gap-3">
           <span className="h-px flex-1 bg-gradient-to-r from-transparent to-white/15" />
-          <p className="font-serif text-[11px] italic tracking-wide text-white/65">
-            {TAGLINES[data.personaType]}
+          <p className="max-w-[260px] truncate font-serif text-[11px] italic tracking-wide text-white/65">
+            {data.tagline || TAGLINES[data.personaType]}
           </p>
           <span className="h-px flex-1 bg-gradient-to-l from-transparent to-white/15" />
         </div>
@@ -229,7 +232,7 @@ const WrapCard = forwardRef<HTMLDivElement, WrapCardProps>(({ data }, ref) => {
                     {stat.label}
                   </span>
                 </div>
-                <p className="text-[26px] font-black leading-none tracking-tight text-white">
+                <p className="truncate text-[26px] font-black leading-none tracking-tight text-white">
                   {stat.value || "0"}
                 </p>
               </div>
@@ -265,7 +268,7 @@ const WrapCard = forwardRef<HTMLDivElement, WrapCardProps>(({ data }, ref) => {
                 Most Used Apps
               </p>
               <div className="flex flex-wrap gap-2">
-                {data.tools.slice(0, 8).map((tool) => {
+                {data.tools.slice(0, 4).map((tool) => {
                   const opt = getToolOption(tool);
                   const Icon = opt.icon;
                   return (
@@ -286,7 +289,7 @@ const WrapCard = forwardRef<HTMLDivElement, WrapCardProps>(({ data }, ref) => {
                 Most Used Languages
               </p>
               <div className="flex flex-wrap gap-2">
-                {data.languages.slice(0, 8).map((lang) => {
+                {data.languages.slice(0, 4).map((lang) => {
                   const opt = getLanguageOption(lang);
                   const Icon = opt.icon;
                   return (
@@ -330,7 +333,7 @@ const WrapCard = forwardRef<HTMLDivElement, WrapCardProps>(({ data }, ref) => {
                 />
                 Personality
               </p>
-              <p className="mt-0.5 whitespace-nowrap text-xs font-black uppercase tracking-wide text-white">
+              <p className="mt-0.5 truncate whitespace-nowrap text-xs font-black uppercase tracking-wide text-white">
                 {data.persona || "Sharma Ji Ka Dev"}
               </p>
             </div>

@@ -46,22 +46,25 @@ const FORMATS: FormatConfig[] = [
   },
   {
     id: 'wide',
-    label: 'Wide',
+    label: 'Post',
     ratio: '4:3',
     dims: '1440×1080',
     width: 1440,
     height: 1080,
-    hint: 'Best for LinkedIn, slides & desktop.',
+    hint: 'Best for Instagram posts, LinkedIn & slides.',
     cardScale: 1.45,
-    btnLabel: 'Download Wide PNG',
+    btnLabel: 'Download Post PNG',
   },
 ];
 
 const THEME_BG: Record<WrapData['theme'], string> = {
+  default: '#09090B',
   obsidian: '#050507',
   midnight: '#070B19',
-  emerald: '#05110E',
+  crimson: '#16070B',
   sunset: '#160A14',
+  bloodred: '#0A0000',
+  violet: '#120724',
 };
 
 interface ExportModalProps {
@@ -85,6 +88,8 @@ export default function ExportModal({ isOpen, onClose, data }: ExportModalProps)
 
   const generateDataUrl = async () => {
     if (!exportNodeRef.current) throw new Error('Export node missing');
+    // Brief delay helps web fonts and external avatars settle before capture on Safari/iOS
+    await new Promise((r) => setTimeout(r, 80));
     return toPng(exportNodeRef.current, {
       cacheBust: true,
       pixelRatio: 1,
@@ -209,8 +214,9 @@ export default function ExportModal({ isOpen, onClose, data }: ExportModalProps)
             style={{
               backgroundColor: bgHex,
               aspectRatio: `${active.width} / ${active.height}`,
+              maxHeight: '100%',
+              maxWidth: '100%',
               height: active.id === 'story' ? '100%' : '82%',
-              width: active.id === 'wide' ? '92%' : 'auto',
             }}
           >
             <div
@@ -233,7 +239,10 @@ export default function ExportModal({ isOpen, onClose, data }: ExportModalProps)
               <button
                 key={f.id}
                 type="button"
-                onClick={() => setFormat(f.id)}
+                onClick={() => {
+                  setFormat(f.id);
+                  setToast('');
+                }}
                 style={
                   isSelected
                     ? {
