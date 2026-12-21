@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./public/og-image.png" alt="DevWrapped.26 — Your 2026 Year in Code" width="100%" />
+  <img src="./public/og-image.png" alt="DevWrapped.26 — Manual Developer Wrapped & GitHub Card Generator for 2026" width="100%" />
 </p>
 
 <h1 align="center">DevWrapped.26</h1>
 
 <p align="center">
   <strong>Your 2026 Year in Code, wrapped in seconds.</strong><br />
-  Auto-sync your 2026 stats from GitHub or customize manually—no login, zero watermarks.
+  Free <strong>manual dev wrapped card</strong> generator — auto-sync your 2026 stats from GitHub or edit every metric manually. No login, no OAuth, zero watermarks.
 </p>
 
 <p align="center">
@@ -17,18 +17,25 @@
 
 ---
 
-A customizable **Year in Code** card generator for developers, students, and open-source contributors. Auto-fill your 2026 stats from GitHub or enter them manually, customize your theme and tech stack, and export crisp, ready-to-share PNGs for Stories, Instagram, X, or LinkedIn.
+**DevWrapped.26** is a customizable **manual developer wrapped** and **Year in Code** card generator for developers, students, and open-source contributors. Auto-fill your 2026 stats from GitHub or build a **manual dev wrapped card** to include LeetCode stats, private work commits, and custom tech stacks—then export crisp, watermark-free PNGs for Stories, Instagram, X, or LinkedIn.
 
 ## Story Preview
 
 <p align="center">
-  <img src="./public/TIRTH-25-wrapped-2026-story.png" alt="DevWrapped.26 Story Export" width="300" />
+  <img src="./public/TIRTH-25-wrapped-2026-story.png" alt="DevWrapped.26 Manual Card Story Export" width="300" />
 </p>
+
+## Why Use a Manual Dev Wrapped Card?
+
+Most "GitHub Wrapped" tools only read public repositories—underselling developers whose real work lives in **private repos**, **company projects**, **college assignments**, or **LeetCode**. DevWrapped.26 lets you:
+- **Skip OAuth & Sign-Up:** No permissions or logins required.
+- **Edit Every Metric Manually:** Customize commits, lines of code, bugs fixed, projects shipped, hours coded, and coffees consumed.
+- **Export Watermark-Free:** Clean PNGs in Story, Square, and Wide ratios.
 
 ## Features
 
 - **3 Persona Modes** — Switch between **Developer**, **Student**, and **Open Source** cards with tailored taglines, stat fields, and dynamic footer icons (`Briefcase`, `GraduationCap`, `Globe`).
-- **GitHub Auto-Fill** — Fetch live profile stats via the built-in `/api/github` route with optional `GITHUB_TOKEN` support to avoid API rate limits.
+- **GitHub Auto-Fill + Manual Mode** — Fetch live profile stats via the built-in `/api/github` route (with optional `GITHUB_TOKEN` support) or type your own stats directly.
 - **Dynamic Theming** — Switch between **Obsidian**, **Midnight**, **Emerald**, and **Sunset** themes with real-time synced accent colors across the card, editor, and export modal.
 - **Full Profile Customization** — Customize your handle, role, company/college, personality badge (defaults to *Sharma Ji Ka Dev*), custom avatar, background image with opacity slider, and a pinned **2026 Remark** sticky note.
 - **Avatar Cropping & Resizing** — Drag, zoom, and crop uploaded avatars into a crisp circular frame before applying them to your card.
@@ -71,7 +78,7 @@ dev-wrapped-26/
 │   │   ├── wrap/page.tsx          # Main card builder & live preview page
 │   │   ├── globals.css
 │   │   ├── icon.svg               # App favicon
-│   │   ├── layout.tsx             # Root layout & SEO metadata
+│   │   ├── layout.tsx             # Root layout, SEO metadata & JSON-LD
 │   │   ├── page.tsx               # Landing page
 │   │   ├── robots.ts              # Search engine crawl rules
 │   │   └── sitemap.ts             # Dynamic XML sitemap
@@ -92,51 +99,3 @@ dev-wrapped-26/
 │       └── cropImage.ts           # Canvas crop helper
 ├── .env.local                     # Optional GITHUB_TOKEN (gitignored)
 └── package.json
-```
-
-## Getting Started
-
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/TIRTH-25/dev-wrapped-26.git](https://github.com/TIRTH-25/dev-wrapped-26.git)
-   cd dev-wrapped-26
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **(Optional) Configure a GitHub token**  
-   Create a `.env.local` file in the root directory to avoid GitHub API rate limits:
-   ```env
-   GITHUB_TOKEN=your_github_personal_access_token
-   ```
-
-4. **Start the development server**
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Deployment
-
-Deploy directly on **[Vercel](https://vercel.com/new)**:
-
-1. Sign in with GitHub and import **`dev-wrapped-26`**.
-2. If you use a GitHub token locally, expand **Environment Variables** and add `GITHUB_TOKEN`.
-3. Click **Deploy**.
-
-## Roadmap
-
-- [ ] Custom developer signature watermark (`Fingerprint` + `devwrap.2026`) on exports
-- [ ] Additional card themes & font styles
-- [ ] Shareable URL links with encoded stats
-
-## Author
-
-**Tirth Patel** ([@TIRTH-25](https://github.com/TIRTH-25))
-
----
-
-*2026 plot twist: it worked on my machine. Nobody asked why.*
