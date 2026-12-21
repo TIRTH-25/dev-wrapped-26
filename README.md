@@ -99,3 +99,89 @@ dev-wrapped-26/
 │       └── cropImage.ts           # Canvas crop helper
 ├── .env.local                     # Optional GITHUB_TOKEN (gitignored)
 └── package.json
+```
+
+## Getting Started
+
+
+
+**Clone the repository**
+```bash
+
+git clone [https://github.com/TIRTH-25/dev-wrapped-26.git](https://github.com/TIRTH-25/dev-wrapped-26.git)
+
+cd dev-wrapped-26
+
+```
+
+
+
+2. **Install dependencies**
+
+```bash
+
+npm install
+
+```
+
+
+
+3. **(Optional) Configure a GitHub token**
+
+Create a `.env.local` file in the root directory to avoid GitHub API rate limits:
+
+```env
+
+GITHUB_TOKEN=your_github_personal_access_token
+
+```
+
+
+
+4. **Start the development server**
+
+```bash
+
+npm run dev
+
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+
+
+## Deployment
+
+
+
+Deploy directly on **[Vercel](https://vercel.com/new)**:
+
+
+
+Sign in with GitHub and import **`dev-wrapped-26`**.
+If you use a GitHub token locally, expand **Environment Variables** and add `GITHUB_TOKEN`.
+Click **Deploy**.
+
+
+## Roadmap
+
+
+
+[ ] Custom developer signature watermark (`Fingerprint` + `devwrap.2026`) on exports
+[ ] Additional card themes & font styles
+[ ] Shareable URL links with encoded stats
+
+
+## Author
+
+
+
+**Tirth Patel** ([@TIRTH-25](https://github.com/TIRTH-25))
+
+
+
+---
+
+
+
+*2026 plot twist: it worked on my machine. Nobody asked why.*
