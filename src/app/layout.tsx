@@ -17,11 +17,11 @@ const SITE_URL = "https://dev-wrapped-26.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "DevWrapped.26 — Your 2026 Year in Code",
+    default: "DevWrapped.26 — 2026 GitHub & Developer Wrap Card Generator",
     template: "%s | DevWrapped.26",
   },
   description:
-    "Turn your 2026 commits, streaks, projects, and top languages into a shareable developer card. Auto-sync from GitHub or customize manually—no login, zero watermarks.",
+    "Free, no-signup 2026 Developer Wrapped card generator. Auto-fill from GitHub or manually add LeetCode, private repos, and tech stack icons.",
   keywords: [
     "Dev Wrapped 2026",
     "GitHub Wrapped 2026",
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "DevWrapped.26",
-    title: "DevWrapped.26 — Your 2026 Year in Code",
+    title: "DevWrapped.26 — 2026 GitHub & Developer Wrap Card Generator",
     description:
-      "Turn your 2026 commits, streaks, projects, and top languages into a shareable developer card. Zero watermarks.",
+      "Free, no-signup 2026 Developer Wrapped card generator. Auto-fill from GitHub or manually add LeetCode, private repos, and tech stack icons.",
     images: [
       {
         url: "/og-image.png",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "DevWrapped.26 — Your 2026 Year in Code",
+    title: "DevWrapped.26 — 2026 GitHub & Developer Wrap Card Generator",
     description:
       "Create a shareable 2026 developer wrap card in seconds. GitHub auto-sync or manual edit.",
     images: ["/og-image.png"],
