@@ -17,15 +17,19 @@ const SITE_URL = "https://dev-wrapped-26.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "DevWrapped.26 — 2026 GitHub & Developer Wrap Card Generator",
+    default: "DevWrapped.26 — Manual Developer Wrapped & GitHub Card Generator",
     template: "%s | DevWrapped.26",
   },
   description:
-    "Free, no-signup 2026 Developer Wrapped card generator. Auto-fill from GitHub or manually add LeetCode, private repos, and tech stack icons.",
+    "Create a manual dev wrapped card for 2026. Auto-fill from GitHub or manually edit commits, LeetCode stats, private repos, and tech stack icons. Free, no sign-up, zero watermarks.",
   keywords: [
+    "dev wrapped manual card",
+    "manual developer wrapped",
+    "manual github wrapped",
     "Dev Wrapped 2026",
     "GitHub Wrapped 2026",
     "Developer Wrapped",
+    "DevWrapped.26",
     "coding stats card",
     "year in code",
     "Next.js",
@@ -37,9 +41,9 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "DevWrapped.26",
-    title: "DevWrapped.26 — 2026 GitHub & Developer Wrap Card Generator",
+    title: "DevWrapped.26 — Manual Developer Wrapped & GitHub Card Generator",
     description:
-      "Free, no-signup 2026 Developer Wrapped card generator. Auto-fill from GitHub or manually add LeetCode, private repos, and tech stack icons.",
+      "Create a manual dev wrapped card for 2026. Auto-fill from GitHub or manually edit commits, LeetCode stats, private repos, and tech stack icons. Free, no sign-up, zero watermarks.",
     images: [
       {
         url: "/og-image.png",
@@ -51,9 +55,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "DevWrapped.26 — 2026 GitHub & Developer Wrap Card Generator",
+    title: "DevWrapped.26 — Manual Developer Wrapped & GitHub Card Generator",
     description:
-      "Create a shareable 2026 developer wrap card in seconds. GitHub auto-sync or manual edit.",
+      "Create a manual dev wrapped card in seconds. GitHub auto-sync or full manual edit for LeetCode & private repos.",
     images: ["/og-image.png"],
   },
   robots: {
@@ -65,6 +69,22 @@ export const metadata: Metadata = {
   },
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  name: "DevWrapped.26",
+  url: SITE_URL,
+  applicationCategory: "DeveloperApplication",
+  operatingSystem: "Any",
+  description:
+    "Free, no-signup 2026 Developer Wrapped generator supporting both GitHub auto-fill and manual card editing for LeetCode stats, private repos, and custom themes.",
+  offers: {
+    "@type": "Offer",
+    price: "0",
+    priceCurrency: "USD",
+  },
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
@@ -72,6 +92,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-[#06070B] text-white">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         {children}
       </body>
     </html>
